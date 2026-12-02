@@ -4,13 +4,14 @@
 [![rank](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/txwhoyy/one-star-planet-earth/rank.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
 [![reward](https://make.fun/badge/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b/txwhoyy/one-star-planet-earth/reward.svg)](https://make.fun/bounty/u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b)
 
-A one-line, 1-star review of Planet Earth, written as a tenant's complaint
-about a rental whose landlord never answers a maintenance ticket. The entry
-is a single plain-text line under 160 characters, written by `main.ts` to
-`/output/entry.txt`.
+A one-line, 1-star review of Planet Earth, written in the voice of a
+long-term tenant: thirty years renting a body here, and the landlord has
+never once fixed the gravity. The entry is a single plain-text line under
+160 characters, written by `main.ts` to `/output/entry.txt`.
 
-> One star. The landlord ignores every maintenance ticket, 97% of the tap
-> water is undrinkable, and the only way to break the lease is to die.
+> One star. Rented a body here for thirty years — the landlord never fixed
+> the gravity, 97% of the water is undrinkable, and breaking the lease is
+> fatal.
 
 ## Run
 
